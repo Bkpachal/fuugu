@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fuugu™ Foaming Toilet Cleaner — Zero Scrubbing Required</title>
+  <meta name="description" content="Dissolve tough hard-water rings, limescale, and rust stains in 20 minutes with Fuugu Climbing Foam. Zero scrubbing required. Bleach-free & septic-safe." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fuugu-clean.vercel.app/" />
+  
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:title" content="Fuugu™ Foaming Toilet Cleaner — Zero Scrubbing Required" />
+  <meta property="og:description" content="Pour 1 pre-measured pouch, wait 20 minutes, and flush away stains. Bleach-free & septic-safe." />
+  <meta property="og:image" content="https://assets.fnel.ai/media/images/f156c238a9eab77db544e6d2e993eb81bb4ed5187f149eeec5f9ee24d0571300.webp" />
+  <meta property="og:type" content="website" />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    body { background-color: #ffffff; color: #1e293b; line-height: 1.6; }
+    
+    /* Top Urgency Bar */
+    .top-bar { background: #dc2626; color: #ffffff; text-align: center; padding: 10px 15px; font-size: 14px; font-weight: 700; letter-spacing: 0.3px; }
+    
+    /* Container */
+    .container { max-width: 1020px; margin: 0 auto; padding: 0 20px; }
+    
+    /* Hero Section */
+    .hero { padding: 40px 0; background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 100%); }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 35px; align-items: center; }
+    .badge { display: inline-block; background: #dbeafe; color: #1d4ed8; font-weight: 700; font-size: 12px; padding: 5px 12px; border-radius: 50px; margin-bottom: 12px; text-transform: uppercase; }
+    h1 { font-size: 36px; line-height: 1.2; color: #0f172a; margin-bottom: 16px; font-weight: 800; }
+    .subhead { font-size: 18px; color: #475569; margin-bottom: 24px; }
+    
+    /* CTA Button */
+    .cta-btn { display: inline-block; width: 100%; max-width: 420px; background: #16a34a; color: #ffffff; text-align: center; padding: 18px 24px; font-size: 19px; font-weight: 800; text-decoration: none; border-radius: 10px; box-shadow: 0 10px 20px rgba(22, 163, 74, 0.25); transition: transform 0.2s, background 0.2s; }
+    .cta-btn:hover { background: #15803d; transform: translateY(-2px); }
+    .trust-line { font-size: 13px; color: #64748b; margin-top: 10px; font-weight: 500; }
+    
+    .hero-img img { width: 100%; border-radius: 16px; box-shadow: 0 12px 30px rgba(0,0,0,0.1); }
+
+    /* Section Styling */
+    .section { padding: 55px 0; }
+    .section-alt { background-color: #f8fafc; }
+    .section-title { text-align: center; font-size: 30px; font-weight: 800; color: #0f172a; margin-bottom: 14px; }
+    .section-desc { text-align: center; max-width: 680px; margin: 0 auto 35px; color: #475569; font-size: 17px; }
+
+    /* Video Box */
+    .video-wrapper { max-width: 680px; margin: 0 auto 30px; border-radius: 16px; overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.12); background: #000; }
+    .video-wrapper video { width: 100%; display: block; }
+    .center-cta { text-align: center; }
+
+    /* Problem vs Solution */
+    .split-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 35px; align-items: center; }
+    .split-grid img { width: 100%; border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+    .compare-list { list-style: none; }
+    .compare-list li { padding: 12px 0; font-size: 16px; border-bottom: 1px solid #e2e8f0; }
+    .compare-list li:last-child { border-bottom: none; }
+
+    /* 3 Steps */
+    .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .step-card { background: #ffffff; padding: 28px 22px; border-radius: 14px; border: 1px solid #e2e8f0; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.03); }
+    .step-num { width: 44px; height: 44px; background: #2563eb; color: #fff; font-weight: 800; font-size: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 14px; }
+    .step-card h3 { font-size: 19px; margin-bottom: 8px; color: #0f172a; }
+    .step-card p { font-size: 15px; color: #475569; }
+
+    /* Reviews */
+    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .review-card { background: #ffffff; padding: 22px; border-radius: 12px; border: 1px solid #e2e8f0; }
+    .stars { color: #f59e0b; font-size: 18px; margin-bottom: 8px; }
+    .review-text { font-size: 15px; color: #334155; font-style: italic; margin-bottom: 12px; }
+    .reviewer { font-size: 14px; font-weight: 700; color: #0f172a; }
+
+    /* Final CTA Box */
+    .final-box { background: #eff6ff; border: 2px solid #bfdbfe; border-radius: 18px; padding: 40px 25px; text-align: center; max-width: 780px; margin: 0 auto; }
+    .final-box h2 { font-size: 28px; margin-bottom: 12px; color: #0f172a; }
+    .final-box p { font-size: 17px; color: #475569; margin-bottom: 24px; }
+
+    /* Footer */
+    footer { background: #0f172a; color: #94a3b8; text-align: center; padding: 30px 20px; font-size: 13px; margin-top: 40px; }
+    footer p { max-width: 750px; margin: 0 auto 8px; }
+    footer a { color: #cbd5e1; text-decoration: underline; margin: 0 8px; }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      .hero-grid, .split-grid, .steps-grid, .reviews-grid { grid-template-columns: 1fr; }
+      h1 { font-size: 28px; }
+      .section-title { font-size: 24px; }
+      .cta-btn { font-size: 17px; padding: 16px 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    🔥 SPECIAL ONLINE OFFER: Up to 70% OFF Today Only — Limited Stock Available!
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Viral Bathroom Cleaning Hack</span>
+        <h1>Throw Away Your Toilet Brush: Dissolve Tough Stains in 20 Mins With Zero Scrubbing!</h1>
+        <p class="subhead">Just pour 1 pre-measured <strong>Fuugu Climbing Foam</strong> pouch into cold water, close the lid, and flush. Bleach-free, ammonia-free, and septic-safe.</p>
+        <a href="/go/order" rel="nofollow sponsored" class="cta-btn">👉 CLAIM UP TO 70% OFF NOW >></a>
+        <p class="trust-line">✅ Fast Shipping &nbsp;|&nbsp; ✅ 30-Day Money-Back Guarantee</p>
+      </div>
+      <div class="hero-img">
+        <img src="https://assets.fnel.ai/media/images/f156c238a9eab77db544e6d2e993eb81bb4ed5187f149eeec5f9ee24d0571300.webp" alt="Fuugu Foaming Toilet Bowl Cleaner" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Demo Video 1 -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Watch Fuugu's Climbing Foam in Action</h2>
+      <p class="section-desc">Unlike ordinary liquid gels that sink straight to the bottom, Fuugu expands upward to reach hidden buildup under the rim.</p>
+      <div class="video-wrapper">
+        <video autoplay loop muted playsinline controls>
+          <source src="https://media.enence.com/theme/fuugu-toilet-bowl-cleaner/product-2/results-video.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="center-cta">
+        <a href="/go/order" rel="nofollow sponsored" class="cta-btn">CHECK AVAILABILITY & DISCOUNT >></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem vs Solution -->
+  <section class="section section-alt">
+    <div class="container split-grid">
+      <div>
+        <img src="https://get-fuugu.com/assets/theme/fuugu-toilet-bowl-cleaner/product-2/why/why.webp?q=80&fm=avif&fit=max&w=1108&s=7f99e20e45c2eecf76fdbfa667b5089d" alt="Why Fuugu Works Better" />
+      </div>
+      <div>
+        <h2 style="font-size: 28px; margin-bottom: 16px; color: #0f172a;">Why Regular Toilet Cleaners & Brushes Fail</h2>
+        <ul class="compare-list">
+          <li>❌ <strong>Liquid gels sink too fast:</strong> Gravity pulls regular cleaners into the bowl water before they touch upper rings.</li>
+          <li>❌ <strong>Toilet brushes trap bacteria:</strong> Scrubbing splashes dirty water and leaves germs sitting in your bathroom.</li>
+          <li>❌ <strong>Harsh chemical fumes:</strong> Heavy bleach irritates your eyes and lungs.</li>
+          <li>✅ <strong>Fuugu expands upward:</strong> Active foaming formula clings to porcelain and under the rim for 20 minutes to break down rust and limescale.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 Simple Steps -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">How It Works in 3 Easy Steps</h2>
+      <p class="section-desc">No gloves, no bending over the bowl, and no messy liquid measuring.</p>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>Tear & Pour</h3>
+          <p>Empty 1 pre-measured Fuugu pouch directly into cold toilet water.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Wait 20 Minutes</h3>
+          <p>Close the lid while the rich purple foam rises and dissolves tough mineral buildup.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>Just Flush</h3>
+          <p>Flush away years of hard-water stains and odors — leaving a fresh, spotless bowl.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Second Video + Reviews -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Real Results Without Lifting a Brush</h2>
+      <p class="section-desc">See how effortless weekly bathroom maintenance becomes with pre-measured pouches.</p>
+      <div class="video-wrapper">
+        <video controls playsinline>
+          <source src="https://assets.fnel.ai/media/videos/ee2aa31d14d2fd73d440f5205fceda0d8d4d7d15a19bf614c66ea0aa11ad08fd.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="reviews-grid" style="margin-top: 40px;">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"I live in a hard-water area and nothing worked on the brown ring until I tried Fuugu. Didn't even touch a brush."</p>
+          <div class="reviewer">— Sarah M. (Verified Buyer)</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Zero harsh bleach smell! My bathroom smells fresh and the bowl looks brand new after just one pouch."</p>
+          <div class="reviewer">— David K. (Verified Buyer)</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Super convenient weekly pouches. Bought the bundle pack so I have enough for all our bathrooms."</p>
+          <div class="reviewer">— Priya R. (Verified Buyer)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="final-box">
+        <h2>Ready for a Sparkling Clean Toilet Without the Scrubbing?</h2>
+        <p>Click below to check current stock and claim your multi-pack discount on the official Fuugu page before today's deal ends.</p>
+        <a href="/go/order" rel="nofollow sponsored" class="cta-btn">YES! GET MY FUUGU DISCOUNT NOW >></a>
+        <p class="trust-line" style="margin-top: 14px;">🔒 256-Bit Secure Checkout &nbsp;|&nbsp; 🚚 Fast Delivery &nbsp;|&nbsp; ↩️ 30-Day Guarantee</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p><strong>Affiliate Disclosure:</strong> This page contains affiliate links. If you purchase through these links, we may earn a commission at no extra cost to you.</p>
+    <p><a href="/privacy">Privacy Policy</a> | <a href="/">Home</a></p>
+    <p>© 2026 Smart Bathroom Hacks. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

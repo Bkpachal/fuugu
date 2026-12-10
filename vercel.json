@@ -1,0 +1,11 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/go/order",
+      "destination": "https://mwzenith.com/13703/1154/2/?",
+      "permanent": false
+    }
+  ]
+}
